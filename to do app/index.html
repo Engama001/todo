@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App - Team Hamtop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <h2>Projects</h2>
+      <ul id="project-list"></ul>
+      <button id="add-project">+ Add Project</button>
+    </aside>
+
+    <main>
+      <header>
+        <h1 id="current-project">Default</h1>
+        <button id="add-todo">+ Add Todo</button>
+      </header>
+      <section id="todo-list"></section>
+    </main>
+  </div>
+
+  <!-- Todo Modal -->
+  <div id="todo-modal" class="modal hidden">
+    <form id="todo-form">
+      <h2>New Todo</h2>
+      <input type="text" id="todo-title" placeholder="Title" required />
+      <textarea id="todo-description" placeholder="Description"></textarea>
+      <input type="date" id="todo-dueDate" required />
+      <select id="todo-priority">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button type="submit">Save</button>
+      <button type="button" id="cancel-todo">Cancel</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>Created by <strong>Team Hamtop</strong><em> from Wired Sky</em></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
